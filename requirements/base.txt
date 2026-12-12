@@ -16,9 +16,9 @@ cssselect2==0.10.1
     # via weasyprint
 diff-match-patch==20241021
     # via django-import-export
-django==5.2.18
+django==5.2.20
     # via
-    #   -r requirements/base.in
+    #   -r base.in
     #   django-admin-index
     #   django-extensions
     #   django-import-export
@@ -27,27 +27,27 @@ django==5.2.18
     #   django-sendfile2
     #   django-solo
 django-admin-index==5.0.0
-    # via -r requirements/base.in
+    # via -r base.in
 django-autoslug==1.9.9
-    # via -r requirements/base.in
+    # via -r base.in
 django-countries==9.1.0
-    # via -r requirements/base.in
+    # via -r base.in
 django-extensions==4.1
-    # via -r requirements/base.in
+    # via -r base.in
 django-import-export==4.4.3
-    # via -r requirements/base.in
+    # via -r base.in
 django-ordered-model==3.7.4
     # via django-admin-index
 django-phonenumber-field[phonenumbers]==9.0.0
-    # via -r requirements/base.in
+    # via -r base.in
 django-privates==4.0.3
-    # via -r requirements/base.in
+    # via -r base.in
 django-sendfile2==0.7.2
     # via
-    #   -r requirements/base.in
+    #   -r base.in
     #   django-privates
 django-solo==2.5.1
-    # via -r requirements/base.in
+    # via -r base.in
 fonttools[woff]==4.67.0
     # via weasyprint
 phonenumbers==9.0.41
@@ -55,7 +55,7 @@ phonenumbers==9.0.41
 pillow==13.0.0
     # via weasyprint
 psycopg[binary]==3.3.6
-    # via -r requirements/base.in
+    # via -r base.in
 psycopg-binary==3.3.6
     # via psycopg
 pycparser==3.11
@@ -65,7 +65,7 @@ pydyf==0.13.0
 pyphen==0.18.1
     # via weasyprint
 python-dotenv==1.2.4
-    # via -r requirements/base.in
+    # via -r base.in
 sqlparse==0.6.0
     # via django
 tablib==3.10.0
@@ -79,7 +79,7 @@ tinyhtml5==2.1.0
 typing-extensions==4.16.0
     # via django-countries
 weasyprint==70.0
-    # via -r requirements/base.in
+    # via -r base.in
 webencodings==0.6.1
     # via
     #   cssselect2
