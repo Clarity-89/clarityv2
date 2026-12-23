@@ -160,7 +160,7 @@ python-dotenv==1.2.4
     #   -r requirements/base.txt
 six==1.17.0
     # via python-dateutil
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via
     #   -c requirements/base.txt
     #   -r requirements/base.txt
